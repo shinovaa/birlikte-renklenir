@@ -1,0 +1,10 @@
+Birlikte Renklenir V3 asset attribution
+Three.js r187 and Water addon — MIT, vendor/LICENSE. https://github.com/mrdoob/three.js
+Unity Grass Instancer MangoButtermilch commit f5983739d6159dbad115950e9ac349a1dd44e78e — MIT assets/Grass-Instancer-MIT.txt. https://github.com/MangoButtermilch/Unity-Grass-Instancer
+Actual local foliage atlas and ground texture from source 6. Infinite Grass Rendering, README Asset credits: FabinhoSC and Reiner foliage textures CC0. https://opengameart.org/content/stylized-grass-and-bush-textures-0 | https://www.reinerstilesets.de/new-textures-billboard-grass/
+Poly Haven CC0: tree_small_02, island_tree_03, grass_medium_01, dandelion_01, periwinkle_plant, mossy_forest HDRI, rock_moss_set_01, pebble_ground_01. https://polyhaven.com/license; https://polyhaven.com/a/tree_small_02; https://polyhaven.com/a/island_tree_03; https://polyhaven.com/a/grass_medium_01; https://polyhaven.com/a/dandelion_01; https://polyhaven.com/a/periwinkle_plant; https://polyhaven.com/a/mossy_forest; https://polyhaven.com/a/rock_moss_set_01; https://polyhaven.com/a/pebble_ground_01
+Tree geometry source and true PBR images preserved in optimized runtime GLB, native branches, leaf components and true source alpha texture cards at authored component centres. No paid/Unity restricted terrain model carried over.
+ambientCG Grass001 — CC0 https://ambientcg.com/view?id=Grass001
+VRoid Studio HairSample_Female — CC0. https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sample-models-come-with-conditions-of-use
+Carve Cloverwhisker Cats Calico Cat and Fernwick environment models — CC0; assets/Cloverwhisker-README.txt. https://www.getcarve.app/developers/models
+Insect art and movement, terrain and pier, waves/foam and light shafts: original procedural V3 code. 
